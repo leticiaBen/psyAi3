@@ -1,9 +1,9 @@
 import pandas as pd
 from nltk.tokenize import word_tokenize
 from nltk.corpus import stopwords
-from sklearn.model_selection import train_test_split
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.svm import LinearSVC
+from sklearn.model_selection import train_test_split
 import nltk
 import joblib
 
@@ -63,6 +63,3 @@ feeling_model.fit(X_train_features, y_train_feeling)
 joblib.dump(sentiment_model, 'sentiment_model.pkl')
 joblib.dump(feeling_model, 'feeling_model.pkl')
 joblib.dump(vectorizer, 'vectorizer.pkl')
-
-# Print success message
-print("\nBest pipelines from TPOT used successfully!")
